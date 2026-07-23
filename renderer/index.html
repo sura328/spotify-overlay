@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="card">
+    <div id="login-view" class="hidden">
+      <p class="msg">Connect your Spotify account</p>
+      <button id="login-btn">Log in with Spotify</button>
+    </div>
+
+    <div id="player-view" class="hidden">
+      <img id="art" src="" alt="" />
+      <div class="info">
+        <div id="track" class="track"></div>
+        <div id="artist" class="artist"></div>
+      </div>
+      <div id="playing-dot" class="dot"></div>
+    </div>
+
+    <div id="idle-view" class="hidden">
+      <p class="msg">Nothing playing</p>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+{
+  "name": "spotify-overlay",
+  "version": "0.1.0",
+  "description": "In-game corner overlay showing the current Spotify track, controllable with global hotkeys.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "cross-env CSC_IDENTITY_AUTO_DISCOVERY=false electron-builder"
+  },
+  "author": "Surafail Asheber",
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.yourname.spotifyoverlay",
+    "productName": "Spotify Overlay",
+    "files": [
+      "main.js",
+      "preload.js",
+      "config.js",
+      "src/**/*",
+      "renderer/**/*"
+    ],
+    "directories": {
+      "output": "C:/temp/spotify-overlay-dist"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "build/icon.icns"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "build/icon.png"
+    }
+  }
+}
